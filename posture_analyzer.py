@@ -10,7 +10,7 @@ from mediapipe.tasks.python import vision
 
 class PostureAnalyzer:
     def __init__(self):
-        """Инициализация ML-модели для определения позы"""
+        
         # Путь к скачанной ML-модели
         model_path = 'pose_landmarker.task'
         
@@ -33,10 +33,7 @@ class PostureAnalyzer:
         print("✅ ML-модель для анализа осанки загружена")
     
     def analyze(self, image_path, output_path=None):
-        """
-        Анализ позы на фото с помощью ML-модели MediaPipe
-        Возвращает: (posture_risk, result_text, output_image_path)
-        """
+      
         if self.landmarker is None:
             return 0, "Модель ML не загружена", image_path
         
@@ -91,14 +88,14 @@ class PostureAnalyzer:
             y2 = int(pose_landmarks[idx2].y * height)
             cv2.line(annotated_image, (x1, y1), (x2, y2), (0, 255, 0), 2)  # Зеленые линии
         
-        # --- Анализ осанки: вычисляем различия между плечами ---
+        
         left_shoulder = pose_landmarks[11]
         right_shoulder = pose_landmarks[12]
         
         shoulder_diff = abs(left_shoulder.y - right_shoulder.y)
         
-        # --- Выносим вердикт ---
-        if shoulder_diff > 0.04:  # Разница больше 4% от высоты кадра
+        
+        if shoulder_diff > 0.04:  
             posture_risk = 2
             result_text = "⚠️ Обнаружена АСИММЕТРИЯ плеч! Рекомендуется консультация врача."
             # Рисуем красный прямоугольник вокруг плеч
