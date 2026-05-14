@@ -72,23 +72,39 @@ http://localhost:5000
 ## Структура проекта
 
 sport-recommendation-system/
-├── app.py                  # Главный файл приложения
-├── models.py               # Модели базы данных
-├── recommender.py          # ML-модель Gradient Boosting
-├── posture_analyzer.py     # Модуль компьютерного зрения
-├── requirements.txt        # Зависимости
-├── templates/              # HTML-шаблоны
-│   ├── base.html
-│   ├── index.html
-│   ├── login.html
-│   ├── register.html
-│   ├── dashboard.html
-│   ├── history.html
-│   └── recommend.html
-├── static/                 # CSS и загрузки
-│   ├── css/
-│   └── uploads/
-└── instance/               # База данных (игнорируется git)
+ app.py                  # Главный файл приложения
+
+models.py  # Модели базы данных
+
+ recommender.py          # ML-модель Gradient Boosting
+ 
+posture_analyzer.py     # Модуль компьютерного зрения
+
+requirements.txt        # Зависимости
+
+templates/              # HTML-шаблон
+
+base.html
+
+index.html
+
+login.html
+
+register.html
+
+dashboard.html
+
+history.html
+
+recommend.html
+
+static/                 # CSS и загрузки
+
+css/
+
+uploads/
+
+instance/               # База данных (игнорируется git)
 
 ## Автор
 
@@ -99,9 +115,7 @@ sport-recommendation-system/
 
 Руководитель: Цыганков Вячеслав Вячеславович
 
-## Лицензия
 
-MIT License
 
 ## Дисклеймер
 
